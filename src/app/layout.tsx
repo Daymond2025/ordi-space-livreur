@@ -3,6 +3,7 @@ import localFont from "next/font/local";
 import { AuthProvider } from "@/context/AuthContext";
 import { NotificationsProvider } from "@/components/notifications/Notifications";
 import { EnregistrementServiceWorker } from "@/components/EnregistrementServiceWorker";
+import { InviteInstallation } from "@/components/InviteInstallation";
 import "./globals.css";
 import { SuiviNavigation } from "@/lib/navigation";
 
@@ -49,6 +50,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="flex min-h-full flex-col bg-background text-brand-ink md:bg-[linear-gradient(160deg,#eef3fb_0%,#e3e9f5_45%,#eef1f8_100%)]">
         <SuiviNavigation />
         <EnregistrementServiceWorker />
+        <InviteInstallation nom="Ordi'Space Livreur" icone="/icons/icon-192.png" couleur="#1d63e0" />
         <AuthProvider>
           <NotificationsProvider>{children}</NotificationsProvider>
         </AuthProvider>
