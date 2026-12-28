@@ -1,10 +1,10 @@
 /** Copié de Cordinateur_App_Web/src/lib/statuts.ts — libellés/couleurs de statut_commande, communs à tout le suivi. */
 export const LIBELLES_STATUT: Record<string, string> = {
   en_attente: "En attente",
-  validee: "Validée",
+  validee: "Confirmée",
   en_preparation: "En attente de livraison",
   en_livraison: "Livraison en cours",
-  livree: "Livrée",
+  livree: "Livrée et payée",
   annulee: "Annulée",
   reportee: "Reportée",
   client_injoignable: "Client injoignable",

@@ -20,7 +20,7 @@ const FILTRES: { id: "tout" | StatutVente; label: string }[] = [
   { id: "tout", label: "Tout" },
   { id: "en_cours", label: "En cours" },
   { id: "en_attente", label: "En attente" },
-  { id: "livree", label: "Livrée" },
+  { id: "livree", label: "Livrée et payée" },
   { id: "annulee", label: "Annulée" },
 ];
 

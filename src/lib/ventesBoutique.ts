@@ -40,7 +40,7 @@ export type ReponseVentes = {
 export const LIBELLE_STATUT_VENTE: Record<StatutVente, string> = {
   en_cours: "En cours",
   en_attente: "En attente",
-  livree: "Livrée",
+  livree: "Livrée et payée",
   annulee: "Annulée",
 };
 
